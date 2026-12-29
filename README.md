@@ -1,40 +1,47 @@
-# Kompas-
-Aplikacja turystyczna 
-# Kompas-
 
-Aplikacja turystyczna ułatwiająca planowanie i odkrywanie tras.
+🧭 Kompas Online
+            🇵🇱 PL
+            🇬🇧 EN
+           📍 GPS 🌙 Ciemny
 
-## Cel projektu
-[Krótko: np. pomoc w wyszukiwaniu szlaków, zapisywaniu ulubionych miejsc i nawigacji w terenie.]
 
-## Planowane funkcje (MVP)
-- [ ] Przeglądanie listy tras i punktów POI
-- [ ] Szczegóły trasy (dystans, czas, poziom trudności)
-- [ ] Zapisywanie ulubionych # Kompas-
+🚐 Kampery (nocleg) 🚆 Rozkłady (bus / pociąg) 🥾 Szlaki turystyczne 🏕️ Schroniska turystyczne 🚕 Numery Taxi 🅿️ Bezpłatne parkingi 💳 Płatne parkingi 🏨 Hotele 🎵 Koncerty 🎭 Teatry 🏦 Banki / ATM 📦 Paczkomaty ⛪ Kościoły
+Wisbech
+Wielka Brytania · Cambridgeshire · GBP
 
-Aplikacja turystyczna ułatwiająca planowanie i odkrywanie tras.
+⛅
+--°C Ładowanie pogody...
+Wiatr: -- km/h · Wilgotność: --%
+🔄 Odśwież
 
-## Cel projektu
 
-Pomoc w wyszukiwaniu szlaków, zapisywaniu ulubionych miejsc oraz wygodnej nawigacji w terenie.
 
-## Planowane funkcje (MVP)
++ Dodaj
+            4 km
+            10 km
+            25 km
+           🔄 Pobierz z sieci (OSM) 🔎 Szukaj więcej (OSM) 📡 OSM z GPS 🌐 Pobierz z Google 🗑️ Wyczyść OSM
+Dodaj wpis
+✕
 
-- [ ] Przeglądanie listy tras i punktów POI
-- [ ] Szczegóły trasy (dystans, czas, poziom trudności)
-- [ ] Zapisywanie ulubionych miejsc
 
-## Technologie / Platforma
+Zapisz
+🕒 Rozkłady jazdy (autobusy i pociągi)
+Orientacyjnie · działa offline
+Wszystkie 🚌 Autobusy 🚆 Pociągi
 
-- **Platforma:** iOS / Web / Android *(do doprecyzowania)*
-- **Stack:** do wyboru (np. SwiftUI / React / Flutter)
 
-## Status projektu
 
-W trakcie planowania (WIP).
-## Technologie / Platforma
-- **Platforma:** [np. iOS / Web / Android]
-- **Stack:** [np. jeszcze do wyboru / SwiftUI / React / Flutter]
 
-## Status projektu
-W trakcie planowania (WIP).
+📍
+Miejsca
+🗓️
+Planer
+💱
+Budżet
+⭐
+Ulubione
+🍄
+Grzyby
+💾
+Dane
